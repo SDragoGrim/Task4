@@ -19,7 +19,8 @@
         {
             var taken = new HashSet<string>(used);
             string[] free = Names.Where(name => !taken.Contains(name)).ToArray();
-
+            var random = new Random();
+            random.Shuffle(free);
             return free.Take(2).ToArray();
         }
 
