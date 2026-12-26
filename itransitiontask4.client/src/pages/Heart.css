@@ -1,0 +1,15 @@
+.hearts {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    height: 22px;
+    margin-bottom: 6px;
+}
+
+.heart {
+    width: 22px;
+    height: 22px;
+    background-image: url('../assets/hearts.png');
+    background-size: 300% 100%;
+    image-rendering: pixelated;
+}

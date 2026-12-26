@@ -1,0 +1,10 @@
+body  {
+    font-family: 'Pixelify Sans', system-ui, sans-serif;
+    background-color: rgb(34, 57, 111);
+}
+* {
+    color: rgb(252, 241, 208) !important;
+}
+.navbar {
+    background-color: rgb(13, 28, 66) 
+}

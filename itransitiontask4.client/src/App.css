@@ -1,0 +1,16 @@
+﻿#root {
+    max-width: 1280px;
+    margin: 0;
+    padding: 0!important;
+    text-align: center;
+}
+
+th, td {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.navbar{
+    width: 100vw;
+}
+

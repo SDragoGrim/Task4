@@ -1,0 +1,17 @@
+.hand {
+    zoom: 0.8;
+}
+
+
+@media (max-width: 768px) {
+    .hand {
+        zoom: 0.55;
+    }
+
+    .first-hiden-child
+    .last-hiden-child {
+        display: none;
+    }
+}
+
+
