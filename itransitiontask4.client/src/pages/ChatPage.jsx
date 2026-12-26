@@ -54,7 +54,6 @@ function ChatPage({ cards }) {
             {messages.map((message, i) => (
                 <div key={i} className={`bg-dark rounded p-2 mb-2 ${message.me ? 'text-end' : 'text-start'}`}>
                     {message.text}
-                    {message.move}
                 </div>
             ))}
         </div>
